@@ -11,9 +11,9 @@ geldikleriyle birlikte** tek listede toplar. Neden ve kimin için geliştirildi�
 
 ## Video
 
-[![nudge tanıtım videosu](docs/media/nudge-demo.jpg)](docs/media/nudge-demo.mp4)
+[![nudge tanıtım videosu](docs/media/nudge-demo.jpg)](https://cdn.jsdelivr.net/gh/semihserdar/nudge@37b66ff/docs/media/nudge-demo.mp4)
 
-[Videoyu izleyin](docs/media/nudge-demo.mp4) (1 dakika, altyazılı). Ekranlardaki bütün veriler uydurmadır. Videoyu Claude Code,
+[Videoyu izleyin](https://cdn.jsdelivr.net/gh/semihserdar/nudge@37b66ff/docs/media/nudge-demo.mp4) (1 dakika, altyazılı; dosyası [docs/media/](docs/media/) altında). Ekranlardaki bütün veriler uydurmadır. Videoyu Claude Code,
 [HyperFrames](https://github.com/heygen-com/hyperframes) ile hazırladı. Müzik: "Happy Beats / Business Moves",
 [ende.app](https://ende.app/en), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
