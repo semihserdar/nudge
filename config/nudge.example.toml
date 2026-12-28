@@ -1,0 +1,58 @@
+# nudge configuration.
+# Copy to config/nudge.toml (git-ignored) and adjust the paths.
+# Another file can be selected with --config or the NUDGE_CONFIG environment variable.
+
+# The only directory nudge writes to: SQLite database, run history and cursors.
+# It must not be inside a source.
+data_dir = "~/.local/share/nudge"
+
+# Sources are added and changed in the interface: Ayarlar > Kaynaklar. The [obsidian],
+# [project_context] and git.roots entries below are only a way to start with some: they are taken
+# over the first time nudge starts, and changing them afterwards has no effect.
+
+# How many days back the first reading of the [obsidian] vault below goes. Later readings cover
+# what was written since the one before.
+first_run_days = 1
+
+# [obsidian]
+# vault = "~/Documents/Obsidian Vault"
+# Folders or single notes that may be read, as paths inside the vault: "Projects/Portal",
+# "Daily/today.md". Nothing else reaches the trackers or the model. Empty list = the whole vault.
+# include_folders = ["Daily Notes", "Projects"]
+# exclude_folders = [".obsidian", ".trash", "attachments"]
+# max_note_chars = 8000
+
+[git]
+# Directories searched for git repositories (each subdirectory with a .git entry).
+# roots = ["~/projects"]
+max_depth = 3
+command_timeout_s = 10
+# Let the agent search commit subjects to check whether work is finished. Repository names and
+# matching subjects are sent to the model.
+agent_search = true
+
+# Optional. A folder of project documents with decisions/ and work/ inside; its name is free. nudge
+# checks the decision record against its index, finds closing work files whose decisions were never
+# put to the decision record and tracks the open "- [ ]" lines of the follow-up list. The loose-ends
+# agent reads the changed decision, feature and work files. Read-only.
+# [project_context]
+# path = "~/projects/my-project/project-context"
+# followups_file = "followups.md"
+
+[llm]
+# none              : no model; collectors, git hygiene and the UI work without one.
+# openai_compatible : any OpenAI-compatible endpoint (OpenRouter, a local Ollama, ...).
+provider = "none"
+# OpenRouter model id, e.g. "anthropic/claude-haiku-5.5"; for Ollama the local model name.
+model = ""
+# "https://openrouter.ai/api/v1", "http://localhost:11434/v1" (Ollama, no key needed), or empty
+# for OpenAI itself.
+base_url = ""
+# Name of the environment variable that holds the API key. The key itself never goes in this file.
+api_key_env = "NUDGE_LLM_API_KEY"
+max_steps = 25
+max_total_tokens = 200000
+
+# Per-agent overrides. Any [llm] key can be overridden for one agent.
+# [llm.agents.loose_ends]
+# model = "anthropic/claude-haiku-5.5"

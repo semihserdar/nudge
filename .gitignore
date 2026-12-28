@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.nicegui/
+dist/
+build/
+*.egg-info/
+
+# Local state and personal configuration
+data/
+config/nudge.toml
+.env
+
+# Generated sample workspace of the demo
+demo/.workspace/
+
+# Personal settings of the coding agent
+.claude/settings.local.json

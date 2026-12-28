@@ -1,0 +1,7 @@
+<!-- day: -3 -->
+Aranacaklar
+
+- [ ] Kargo firmasının destek hattını ara, deneme hesabının süresi doluyor
+- [x] Muhasebeye fatura adresini bildir
+
+Emre sunucu taşımasının tarihini sordu, cuma gününe kadar dönüş yapacağım.

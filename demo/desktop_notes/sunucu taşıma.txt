@@ -1,0 +1,5 @@
+<!-- day: -8 -->
+Sunucu taşıma notları
+
+Eski sunucudaki zamanlanmış görevlerin listesini çıkardım, dosya paylaşımda.
+Yeni sunucuda gece yedeği henüz denenmedi. Taşımadan önce bir kez geri yükleyip bakmam lazım.

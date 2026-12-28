@@ -1,0 +1,14 @@
+author = "Derya Deneme"
+
+[[repo]]
+name = "kitap-api"
+commits = [
+    { day = -26, message = "fix: late fee across year end" },
+    { day = -8, message = "feat: import books from CSV" },
+    { day = -6, message = "fix: localize date in reservation mail" },
+]
+
+[[repo]]
+name = "kitap-mobil"
+commits = [{ day = -15, message = "feat: reading list screen" }]
+uncommitted = ["lib/scan.dart"]

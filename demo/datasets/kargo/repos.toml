@@ -1,0 +1,24 @@
+# Repositories of the sample developer. Days are relative to the day the workspace is built.
+author = "Deniz Örnek"
+
+[[repo]]
+name = "rota-api"
+commits = [
+    { day = -26, message = "feat: add order cancel flow" },
+    { day = -12, message = "chore: upgrade logback" },
+    { day = -5, message = "feat: retry payment requests" },
+]
+uncommitted = ["src/orders/search.sql"]
+
+[[repo]]
+name = "rota-web"
+commits = [
+    { day = -20, message = "feat: order detail page" },
+    { day = -5, message = "fix: shifted date filter in order list" },
+]
+unpushed = [{ day = -1, message = "style: align order table" }]
+
+[[repo]]
+name = "rota-bildirim"
+commits = [{ day = -10, message = "fix: send mail templates as UTF-8" }]
+stash = "queue alert draft"
