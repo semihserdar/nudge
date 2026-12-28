@@ -49,7 +49,7 @@ gereken yerde kullanılır.
 | openai SDK, OpenRouter | Modele erişim | Aynı kodla farklı modeller denenir, karşılaştırma buna dayanır |
 | SQLite | Kayıtlar | Sunucu gerekmez, tek dosyadır |
 | pytest, ruff, mypy | Test, biçim, tip denetimi | Her değişiklikten önce geçmesi zorunlu |
-| HyperFrames ya da brag | Video demosu | 8. adımda güncel belgeleri okunup seçilecek |
+| HyperFrames | Video demosu | Video HTML olarak yazılır, yeniden üretilebilir; müzik brag'in CC BY 4.0 lisanslı parçası |
 
 Agent döngüsü bir framework ile değil projede yazıldı
 ([karar 0007](docs/decisions/0007-own-agent-loop.md)): durma koşulları, araç hatasının modele dönmesi
@@ -172,12 +172,12 @@ Bitti: "Sabah açtığımda ne yapmalıyım?" sorusunu ilk ekran yanıtlıyor.
       nedeni, ölçüm sonuçları
 - [x] Agent'ın neden gerekli olduğu, neyi ekleyip neyi eklemediği örneklerle
 - [x] İyileştirme sonrası ölçüm README'de
-- [ ] Video ve depo adresi README'ye eklenir
-- [ ] Herkese açık GitHub deposu
+- [x] Video ve depo adresi README'ye eklenir
+- [x] Herkese açık GitHub deposu
 
 ### 8. Video
 
-- [ ] Örnek veriyle bütün ekranları gezen, yapay zekâyla hazırlanmış video: müzik, altyazı, geçişler
+- [x] Örnek veriyle ana ekranları gezen, yapay zekâyla hazırlanmış video: müzik, altyazı, geçişler
 
 ## Plandan çıkarılanlar
 
@@ -222,6 +222,7 @@ Bitti: "Sabah açtığımda ne yapmalıyım?" sorusunu ilk ekran yanıtlıyor.
   kullanıcının kapattığı işi yeniden açabiliyordu. Kural dokümanda vardı, testi yoktu; bu yüzden bütün testler geçiyordu.
   **İşe yaramayan:** maliyetle ilgili bir bulgu yanlıştı, bu yüzden her bulgu önce doğrulandı. Maskeleme ve araçlar
   değişti; demodaki kayıtlı çalıştırma yenilenmedi.
+- Video HyperFrames ile hazırlandı. Ayarlar ekranı, bilgisayardaki klasör yolunu gösterdiği için videoya alınmadı.
 - Yayınlanacak bütün dosyalar gizli bilgi, gerçek ad, kurum ve adres için tarandı.
 - Haiku 5.5'in neden kullanıldığı README'ye yazıldı: hedefi tutuyor, ucuz, araçları doğru kullanıyor. Başka modelle
   karşılaştırma yapılmadı, plandaki adım açık.

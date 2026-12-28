@@ -9,6 +9,14 @@ nudge, not klasörlerini (Obsidian ya da `.md`/`.txt` dosyaları), proje belgele
 geldikleriyle birlikte** tek listede toplar. Neden ve kimin için geliştirildiği
 [INTENT.md](INTENT.md)'de yazar.
 
+## Video
+
+[![nudge tanıtım videosu](docs/media/nudge-demo.jpg)](docs/media/nudge-demo.mp4)
+
+[Videoyu izleyin](docs/media/nudge-demo.mp4) (1 dakika, altyazılı). Ekranlardaki bütün veriler uydurmadır. Videoyu Claude Code,
+[HyperFrames](https://github.com/heygen-com/hyperframes) ile hazırladı. Müzik: "Happy Beats / Business Moves",
+[ende.app](https://ende.app/en), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Ne yapar
 
 | Özellik | LLM gerekir mi? |
@@ -185,6 +193,7 @@ kendi agent'ında skill yoktur, çünkü tek görevi vardır; denetimleri de zat
 | SQLite | Sunucu gerektirmiyor, bütün kayıtlar bilgisayarda tek dosyada ([karar 0006](docs/decisions/0006-sqlite-single-source.md)) |
 | Projede yazılan agent döngüsü | Durma koşulları, hata yönetimi ve token sınırı açıkça görülüyor ve test ediliyor ([karar 0007](docs/decisions/0007-own-agent-loop.md)) |
 | pytest, ruff, mypy | Testler model çağırmadan ve ağa çıkmadan çalışıyor |
+| HyperFrames | Tanıtım videosu HTML olarak yazılıp bilgisayarda oluşturuluyor; metin ya da ekran değişince yeniden üretilebiliyor |
 | Claude Code | Proje bu kodlama agent'ıyla, [AGENTS.md](AGENTS.md)'deki kurallarla geliştirildi |
 
 ## Kendi notlarınızla kurulum
